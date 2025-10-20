@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company | Battery Performance Analysis</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo"><i class="fas fa-bolt"></i>Com<span>pany</span></a>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Advanced Battery Performance Analysis</h1>
+            <p>Maximize your battery investment with our comprehensive voltage analysis, capacity testing, and performance optimization services. We help businesses and individuals make informed decisions about their energy storage systems.</p>
+            <div class="hero-btns">
+                <a href="#services" class="btn">Our Services</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Our Analysis Services</h2>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Residential Battery Analysis</h3>
+                    <p>Comprehensive analysis of residential battery storage systems including voltage stability, capacity degradation, and performance optimization for home energy solutions.</p>
+                    <div class="price">€300<span>/analysis</span></div>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> Voltage & Current Analysis</li>
+                        <li><i class="fas fa-check"></i> Capacity Degradation Assessment</li>
+                        <li><i class="fas fa-check"></i> Performance Metrics & Reporting</li>
+                        <li><i class="fas fa-check"></i> Optimization Recommendations</li>
+                    </ul>
+                    <a href="#contact" class="btn">Get Started</a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Commercial Battery Analysis</h3>
+                    <p>Advanced analysis for commercial and industrial battery systems including load testing, thermal performance, and ROI calculations for large-scale energy storage.</p>
+                    <div class="price">€500<span>/analysis</span></div>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> Comprehensive Load Testing</li>
+                        <li><i class="fas fa-check"></i> Thermal Performance Analysis</li>
+                        <li><i class="fas fa-check"></i> ROI & Financial Assessment</li>
+                        <li><i class="fas fa-check"></i> Custom Reporting & Recommendations</li>
+                    </ul>
+                    <a href="#contact" class="btn">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's Start a Conversation</h3>
+                    <p>Ready to optimize your battery performance? Contact us today to schedule a consultation and learn how our analysis services can extend your battery life and improve efficiency.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Our Office</h4>
+                                <p>Energy Innovation Park<br>City, Country</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+XXX X XXX XXXX</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@company-analysis.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service" class="form-control" required>
+                                <option value="">Select a service</option>
+                                <option value="personal">Residential Analysis</option>
+                                <option value="business">Commercial Analysis</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" class="form-control" placeholder="Tell us about your battery system and analysis needs..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Company Analysis</h3>
+                    <p>Specializing in advanced battery performance analysis, voltage testing, and optimization solutions for residential and commercial energy storage systems.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Our Services</h3>
+                    <div class="service-tabs">
+                        <div class="tab-buttons">
+                            <button class="tab-btn active" data-tab="residential">Residential</button>
+                            <button class="tab-btn" data-tab="commercial">Commercial</button>
+                            <button class="tab-btn" data-tab="industrial">Industrial</button>
+                        </div>
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="residential">
+                                <h4>Residential Battery Analysis</h4>
+                                <p>Complete analysis of home battery systems including performance metrics, lifespan estimation, and optimization recommendations.</p>
+                                <ul>
+                                    <li>Voltage stability testing</li>
+                                    <li>Capacity degradation analysis</li>
+                                    <li>Performance optimization</li>
+                                </ul>
+                            </div>
+                            <div class="tab-pane" id="commercial">
+                                <h4>Commercial Battery Analysis</h4>
+                                <p>Advanced testing for business battery systems with ROI calculations and efficiency improvements.</p>
+                                <ul>
+                                    <li>Load testing & analysis</li>
+                                    <li>Thermal performance evaluation</li>
+                                    <li>Financial assessment</li>
+                                </ul>
+                            </div>
+                            <div class="tab-pane" id="industrial">
+                                <h4>Industrial Battery Solutions</h4>
+                                <p>Comprehensive solutions for industrial-scale battery systems with predictive maintenance and performance monitoring.</p>
+                                <ul>
+                                    <li>Predictive maintenance analysis</li>
+                                    <li>Performance monitoring systems</li>
+                                    <li>Customized reporting</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Company Battery Analysis. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
